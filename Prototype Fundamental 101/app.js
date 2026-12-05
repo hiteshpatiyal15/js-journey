@@ -11,6 +11,3 @@ console.log(Emp.prototype);
 console.log(Emp.prototype.work);
 console.log(Emp.prototype.constructor === Emp);
 
-
-
-
